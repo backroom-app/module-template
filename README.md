@@ -6,6 +6,7 @@ A starting point for a [Backroom](https://joinbackroom.app) module. Press **Use 
 
 - `module.js`: the module. It's the body of a function and ends with one `return { id, hosts, ... }`. This example is a cover module (`getCovers`) for a made-up `api.example.com`, with one password setting.
 - `test-offline.mjs`: loads `module.js` the way Backroom does, with a fake `fetch`. Run `node test-offline.mjs`. It uses no live network.
+- `AGENTS.md`: the module format, methods, settings and rules in one page, for your coding agent.
 - `LICENSE`: MIT. Change it if you like.
 
 ## Make it yours
